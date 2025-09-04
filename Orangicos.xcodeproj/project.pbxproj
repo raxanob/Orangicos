@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E08FB56D2E69ED3B0032C0B6 /* OrangicosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB56C2E69ED3B0032C0B6 /* OrangicosApp.swift */; };
+		E08FB56F2E69ED3B0032C0B6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB56E2E69ED3B0032C0B6 /* ContentView.swift */; };
+		E08FB5712E69ED3E0032C0B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E08FB5702E69ED3E0032C0B6 /* Assets.xcassets */; };
+		E08FB5742E69ED3E0032C0B6 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E08FB5732E69ED3E0032C0B6 /* Preview Assets.xcassets */; };
+		E08FB57E2E69ED3F0032C0B6 /* OrangicosTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB57D2E69ED3F0032C0B6 /* OrangicosTests.swift */; };
+		E08FB5882E69ED3F0032C0B6 /* OrangicosUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB5872E69ED3F0032C0B6 /* OrangicosUITests.swift */; };
+		E08FB58A2E69ED3F0032C0B6 /* OrangicosUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB5892E69ED3F0032C0B6 /* OrangicosUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E08FB57A2E69ED3F0032C0B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E08FB5612E69ED3B0032C0B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E08FB5682E69ED3B0032C0B6;
+			remoteInfo = Orangicos;
+		};
+		E08FB5842E69ED3F0032C0B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E08FB5612E69ED3B0032C0B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E08FB5682E69ED3B0032C0B6;
+			remoteInfo = Orangicos;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E08FB5692E69ED3B0032C0B6 /* Orangicos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Orangicos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E08FB56C2E69ED3B0032C0B6 /* OrangicosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrangicosApp.swift; sourceTree = "<group>"; };
+		E08FB56E2E69ED3B0032C0B6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E08FB5702E69ED3E0032C0B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E08FB5732E69ED3E0032C0B6 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E08FB5792E69ED3F0032C0B6 /* OrangicosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrangicosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E08FB57D2E69ED3F0032C0B6 /* OrangicosTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrangicosTests.swift; sourceTree = "<group>"; };
+		E08FB5832E69ED3F0032C0B6 /* OrangicosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrangicosUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E08FB5872E69ED3F0032C0B6 /* OrangicosUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrangicosUITests.swift; sourceTree = "<group>"; };
+		E08FB5892E69ED3F0032C0B6 /* OrangicosUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrangicosUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E08FB5662E69ED3B0032C0B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E08FB5762E69ED3F0032C0B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E08FB5802E69ED3F0032C0B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E08FB5602E69ED3B0032C0B6 = {
+			isa = PBXGroup;
+			children = (
+				E08FB56B2E69ED3B0032C0B6 /* Orangicos */,
+				E08FB57C2E69ED3F0032C0B6 /* OrangicosTests */,
+				E08FB5862E69ED3F0032C0B6 /* OrangicosUITests */,
+				E08FB56A2E69ED3B0032C0B6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E08FB56A2E69ED3B0032C0B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E08FB5692E69ED3B0032C0B6 /* Orangicos.app */,
+				E08FB5792E69ED3F0032C0B6 /* OrangicosTests.xctest */,
+				E08FB5832E69ED3F0032C0B6 /* OrangicosUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E08FB56B2E69ED3B0032C0B6 /* Orangicos */ = {
+			isa = PBXGroup;
+			children = (
+				E08FB56C2E69ED3B0032C0B6 /* OrangicosApp.swift */,
+				E08FB56E2E69ED3B0032C0B6 /* ContentView.swift */,
+				E08FB5702E69ED3E0032C0B6 /* Assets.xcassets */,
+				E08FB5722E69ED3E0032C0B6 /* Preview Content */,
+			);
+			path = Orangicos;
+			sourceTree = "<group>";
+		};
+		E08FB5722E69ED3E0032C0B6 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E08FB5732E69ED3E0032C0B6 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E08FB57C2E69ED3F0032C0B6 /* OrangicosTests */ = {
+			isa = PBXGroup;
+			children = (
+				E08FB57D2E69ED3F0032C0B6 /* OrangicosTests.swift */,
+			);
+			path = OrangicosTests;
+			sourceTree = "<group>";
+		};
+		E08FB5862E69ED3F0032C0B6 /* OrangicosUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E08FB5872E69ED3F0032C0B6 /* OrangicosUITests.swift */,
+				E08FB5892E69ED3F0032C0B6 /* OrangicosUITestsLaunchTests.swift */,
+			);
+			path = OrangicosUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E08FB5682E69ED3B0032C0B6 /* Orangicos */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E08FB58D2E69ED3F0032C0B6 /* Build configuration list for PBXNativeTarget "Orangicos" */;
+			buildPhases = (
+				E08FB5652E69ED3B0032C0B6 /* Sources */,
+				E08FB5662E69ED3B0032C0B6 /* Frameworks */,
+				E08FB5672E69ED3B0032C0B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Orangicos;
+			productName = Orangicos;
+			productReference = E08FB5692E69ED3B0032C0B6 /* Orangicos.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E08FB5782E69ED3F0032C0B6 /* OrangicosTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E08FB5902E69ED3F0032C0B6 /* Build configuration list for PBXNativeTarget "OrangicosTests" */;
+			buildPhases = (
+				E08FB5752E69ED3F0032C0B6 /* Sources */,
+				E08FB5762E69ED3F0032C0B6 /* Frameworks */,
+				E08FB5772E69ED3F0032C0B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E08FB57B2E69ED3F0032C0B6 /* PBXTargetDependency */,
+			);
+			name = OrangicosTests;
+			productName = OrangicosTests;
+			productReference = E08FB5792E69ED3F0032C0B6 /* OrangicosTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E08FB5822E69ED3F0032C0B6 /* OrangicosUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E08FB5932E69ED3F0032C0B6 /* Build configuration list for PBXNativeTarget "OrangicosUITests" */;
+			buildPhases = (
+				E08FB57F2E69ED3F0032C0B6 /* Sources */,
+				E08FB5802E69ED3F0032C0B6 /* Frameworks */,
+				E08FB5812E69ED3F0032C0B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E08FB5852E69ED3F0032C0B6 /* PBXTargetDependency */,
+			);
+			name = OrangicosUITests;
+			productName = OrangicosUITests;
+			productReference = E08FB5832E69ED3F0032C0B6 /* OrangicosUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E08FB5612E69ED3B0032C0B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					E08FB5682E69ED3B0032C0B6 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					E08FB5782E69ED3F0032C0B6 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = E08FB5682E69ED3B0032C0B6;
+					};
+					E08FB5822E69ED3F0032C0B6 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = E08FB5682E69ED3B0032C0B6;
+					};
+				};
+			};
+			buildConfigurationList = E08FB5642E69ED3B0032C0B6 /* Build configuration list for PBXProject "Orangicos" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E08FB5602E69ED3B0032C0B6;
+			productRefGroup = E08FB56A2E69ED3B0032C0B6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E08FB5682E69ED3B0032C0B6 /* Orangicos */,
+				E08FB5782E69ED3F0032C0B6 /* OrangicosTests */,
+				E08FB5822E69ED3F0032C0B6 /* OrangicosUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E08FB5672E69ED3B0032C0B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E08FB5742E69ED3E0032C0B6 /* Preview Assets.xcassets in Resources */,
+				E08FB5712E69ED3E0032C0B6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E08FB5772E69ED3F0032C0B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E08FB5812E69ED3F0032C0B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E08FB5652E69ED3B0032C0B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E08FB56F2E69ED3B0032C0B6 /* ContentView.swift in Sources */,
+				E08FB56D2E69ED3B0032C0B6 /* OrangicosApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E08FB5752E69ED3F0032C0B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E08FB57E2E69ED3F0032C0B6 /* OrangicosTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E08FB57F2E69ED3F0032C0B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E08FB58A2E69ED3F0032C0B6 /* OrangicosUITestsLaunchTests.swift in Sources */,
+				E08FB5882E69ED3F0032C0B6 /* OrangicosUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E08FB57B2E69ED3F0032C0B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E08FB5682E69ED3B0032C0B6 /* Orangicos */;
+			targetProxy = E08FB57A2E69ED3F0032C0B6 /* PBXContainerItemProxy */;
+		};
+		E08FB5852E69ED3F0032C0B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E08FB5682E69ED3B0032C0B6 /* Orangicos */;
+			targetProxy = E08FB5842E69ED3F0032C0B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E08FB58B2E69ED3F0032C0B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E08FB58C2E69ED3F0032C0B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E08FB58E2E69ED3F0032C0B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Orangicos/Preview Content\"";
+				DEVELOPMENT_TEAM = PUT3745C65;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rayanexavier.Orangicos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E08FB58F2E69ED3F0032C0B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Orangicos/Preview Content\"";
+				DEVELOPMENT_TEAM = PUT3745C65;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rayanexavier.Orangicos;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E08FB5912E69ED3F0032C0B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PUT3745C65;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rayanexavier.OrangicosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Orangicos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Orangicos";
+			};
+			name = Debug;
+		};
+		E08FB5922E69ED3F0032C0B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PUT3745C65;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rayanexavier.OrangicosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Orangicos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Orangicos";
+			};
+			name = Release;
+		};
+		E08FB5942E69ED3F0032C0B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PUT3745C65;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rayanexavier.OrangicosUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Orangicos;
+			};
+			name = Debug;
+		};
+		E08FB5952E69ED3F0032C0B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PUT3745C65;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rayanexavier.OrangicosUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Orangicos;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E08FB5642E69ED3B0032C0B6 /* Build configuration list for PBXProject "Orangicos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E08FB58B2E69ED3F0032C0B6 /* Debug */,
+				E08FB58C2E69ED3F0032C0B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E08FB58D2E69ED3F0032C0B6 /* Build configuration list for PBXNativeTarget "Orangicos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E08FB58E2E69ED3F0032C0B6 /* Debug */,
+				E08FB58F2E69ED3F0032C0B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E08FB5902E69ED3F0032C0B6 /* Build configuration list for PBXNativeTarget "OrangicosTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E08FB5912E69ED3F0032C0B6 /* Debug */,
+				E08FB5922E69ED3F0032C0B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E08FB5932E69ED3F0032C0B6 /* Build configuration list for PBXNativeTarget "OrangicosUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E08FB5942E69ED3F0032C0B6 /* Debug */,
+				E08FB5952E69ED3F0032C0B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E08FB5612E69ED3B0032C0B6 /* Project object */;
+}
