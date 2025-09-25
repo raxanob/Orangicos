@@ -7,8 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E017C7832E85B0CB00CCD569 /* HomePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E017C7822E85B0CB00CCD569 /* HomePresenter.swift */; };
+		E017C7852E85B24E00CCD569 /* HomeInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E017C7842E85B24E00CCD569 /* HomeInteractor.swift */; };
+		E017C7872E85B35A00CCD569 /* Produto.swift in Sources */ = {isa = PBXBuildFile; fileRef = E017C7862E85B35A00CCD569 /* Produto.swift */; };
+		E017C78E2E85B6D100CCD569 /* HomeRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E017C78D2E85B6D100CCD569 /* HomeRouter.swift */; };
+		E017C7902E85CAD500CCD569 /* HomeBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E017C78F2E85CAD500CCD569 /* HomeBuilder.swift */; };
+		E017C7942E85D09E00CCD569 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E017C7932E85D09E00CCD569 /* DetailView.swift */; };
 		E08FB56D2E69ED3B0032C0B6 /* OrangicosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB56C2E69ED3B0032C0B6 /* OrangicosApp.swift */; };
-		E08FB56F2E69ED3B0032C0B6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB56E2E69ED3B0032C0B6 /* ContentView.swift */; };
+		E08FB56F2E69ED3B0032C0B6 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB56E2E69ED3B0032C0B6 /* HomeView.swift */; };
 		E08FB5712E69ED3E0032C0B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E08FB5702E69ED3E0032C0B6 /* Assets.xcassets */; };
 		E08FB5742E69ED3E0032C0B6 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E08FB5732E69ED3E0032C0B6 /* Preview Assets.xcassets */; };
 		E08FB57E2E69ED3F0032C0B6 /* OrangicosTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FB57D2E69ED3F0032C0B6 /* OrangicosTests.swift */; };
@@ -34,9 +40,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		E017C7822E85B0CB00CCD569 /* HomePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePresenter.swift; sourceTree = "<group>"; };
+		E017C7842E85B24E00CCD569 /* HomeInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeInteractor.swift; sourceTree = "<group>"; };
+		E017C7862E85B35A00CCD569 /* Produto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Produto.swift; sourceTree = "<group>"; };
+		E017C78D2E85B6D100CCD569 /* HomeRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRouter.swift; sourceTree = "<group>"; };
+		E017C78F2E85CAD500CCD569 /* HomeBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeBuilder.swift; sourceTree = "<group>"; };
+		E017C7932E85D09E00CCD569 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
 		E08FB5692E69ED3B0032C0B6 /* Orangicos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Orangicos.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E08FB56C2E69ED3B0032C0B6 /* OrangicosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrangicosApp.swift; sourceTree = "<group>"; };
-		E08FB56E2E69ED3B0032C0B6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E08FB56E2E69ED3B0032C0B6 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		E08FB5702E69ED3E0032C0B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E08FB5732E69ED3E0032C0B6 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		E08FB5792E69ED3F0032C0B6 /* OrangicosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrangicosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -71,6 +83,75 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		E017C7812E85AF6E00CCD569 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				E017C78C2E85B6BF00CCD569 /* Router */,
+				E017C78B2E85B42000CCD569 /* View */,
+				E017C7892E85B40600CCD569 /* Interactor */,
+				E017C78A2E85B41300CCD569 /* Presenter */,
+				E017C7882E85B35F00CCD569 /* Entitys */,
+				E017C78F2E85CAD500CCD569 /* HomeBuilder.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		E017C7882E85B35F00CCD569 /* Entitys */ = {
+			isa = PBXGroup;
+			children = (
+				E017C7862E85B35A00CCD569 /* Produto.swift */,
+			);
+			path = Entitys;
+			sourceTree = "<group>";
+		};
+		E017C7892E85B40600CCD569 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				E017C7842E85B24E00CCD569 /* HomeInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		E017C78A2E85B41300CCD569 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				E017C7822E85B0CB00CCD569 /* HomePresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		E017C78B2E85B42000CCD569 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				E08FB56E2E69ED3B0032C0B6 /* HomeView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		E017C78C2E85B6BF00CCD569 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				E017C78D2E85B6D100CCD569 /* HomeRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		E017C7912E85D07D00CCD569 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				E017C7922E85D08900CCD569 /* View */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		E017C7922E85D08900CCD569 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				E017C7932E85D09E00CCD569 /* DetailView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
 		E08FB5602E69ED3B0032C0B6 = {
 			isa = PBXGroup;
 			children = (
@@ -95,7 +176,8 @@
 			isa = PBXGroup;
 			children = (
 				E08FB56C2E69ED3B0032C0B6 /* OrangicosApp.swift */,
-				E08FB56E2E69ED3B0032C0B6 /* ContentView.swift */,
+				E017C7912E85D07D00CCD569 /* Detail */,
+				E017C7812E85AF6E00CCD569 /* Home */,
 				E08FB5702E69ED3E0032C0B6 /* Assets.xcassets */,
 				E08FB5722E69ED3E0032C0B6 /* Preview Content */,
 			);
@@ -257,8 +339,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E08FB56F2E69ED3B0032C0B6 /* ContentView.swift in Sources */,
+				E017C7872E85B35A00CCD569 /* Produto.swift in Sources */,
+				E017C7942E85D09E00CCD569 /* DetailView.swift in Sources */,
+				E017C78E2E85B6D100CCD569 /* HomeRouter.swift in Sources */,
+				E017C7832E85B0CB00CCD569 /* HomePresenter.swift in Sources */,
+				E017C7902E85CAD500CCD569 /* HomeBuilder.swift in Sources */,
+				E08FB56F2E69ED3B0032C0B6 /* HomeView.swift in Sources */,
 				E08FB56D2E69ED3B0032C0B6 /* OrangicosApp.swift in Sources */,
+				E017C7852E85B24E00CCD569 /* HomeInteractor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -11,7 +11,7 @@ import SwiftUI
 struct OrangicosApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeModuleBuilder.build()
         }
     }
 }
